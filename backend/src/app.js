@@ -10,9 +10,9 @@ import { funcModel } from './features/funcionarios/funcModel.js';
 import { userModel } from './features/usuarios/userModel.js';
 
 // Importação de Rotas
-import { epiRoutes } from './features/epis/epiRoutes.js';
-import { funcRoutes } from './features/funcionarios/funcRoutes.js';
-import { userRoutes } from './features/usuarios/userRoutes.js';
+import  epiRoutes  from './features/epis/epiRoutes.js';
+import  funcRoutes  from './features/funcionarios/funcRoutes.js';
+import  userRoutes  from './features/usuarios/userRoutes.js';
 
 const app = express();
 connection.sync();
